@@ -1,4 +1,4 @@
-# 🎭 Character Portrait Generator
+# 🎭 CharacterForge
 
 A powerful, AI-driven pipeline for generating cinematic character portraits directly from literary works. This application uses Retrieval-Augmented Generation (RAG) to analyze books, identify major characters, and generate context-aware image prompts for local ComfyUI instances.
 
